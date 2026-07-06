@@ -1,11 +1,12 @@
 {
-  "name": "improbabilii",
+  "name": "improbabilii.ro",
   "version": "1.0.0",
-  "description": "",
+  "description": "Improbabilii.ro website",
   "license": "ISC",
   "author": "Alex Zaharia",
   "type": "commonjs",
   "main": "index.js",
+  "repository": "https://github.com/alexzaharia24/improbabilii.ro",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }
